@@ -13,13 +13,13 @@ Designed to mirror production card-portfolio risk workflows: deterministic synth
 | Metric | Verified Warehouse Value |
 | :--- | :--- |
 | **Portfolio Scale** | 2,000 Cardholders · 120 Merchants · 54,255 Transactions · 24,000 Billing Statements |
-| **Total Approved Spend Volume** | INR 333.45M |
-| **Peak Spend Month** | `[Paste Peak Spend Month from terminal, e.g. Oct (INR XX.XXM)]` |
+| **Total Approved Spend Volume** | INR 333.46M (Avg Ticket: INR 6,235.81 · 1,664 Avg Monthly Active Cards) |
+| **Peak Spend Month** | Oct (INR 37.49M) |
 | **Overall Portfolio Fraud Rate** | 86.3 bps |
-| **Velocity Fraud Bursts Flagged** | `[Paste count & precision from terminal, e.g. 65 (98.X% precision)]` |
-| **Highest-Risk Channel / MCC** | `[Paste Highest Fraud Channel & MCC from terminal]` |
-| **Dec-2025 Exposure at Risk (30+ DPD)** | `[Paste Dec-2025 Risk Exposure from terminal, e.g. INR XX.XXM]` |
-| **Automated Data Quality Gates** | 7 / 7 Pytest Checks Passing (CI Verified) |
+| **Velocity Fraud Bursts Flagged** | 65 (100.0% precision) |
+| **Highest-Risk Channel / MCC** | International (353.1 bps) / Luxury & Jewelry (453.6 bps) |
+| **Dec-2025 Exposure at Risk (30+ DPD)** | INR 9.91M |
+| **Automated Data Quality Gates** | 7 / 7 Pytest Checks Passing (CI Verified) ||
 
 ---
 
